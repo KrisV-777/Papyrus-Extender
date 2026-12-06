@@ -14,13 +14,16 @@ concept Container = requires(T a)
     typename T::value_type;
     {
         a.begin()
-    } -> std::input_iterator;
+    }
+        ->std::input_iterator;
     {
         a.end()
-    } -> std::input_iterator;
+    }
+        ->std::input_iterator;
     {
         a.size()
-    } -> std::convertible_to<size_t>;
+    }
+        ->std::convertible_to<size_t>;
 };
 
 struct Random

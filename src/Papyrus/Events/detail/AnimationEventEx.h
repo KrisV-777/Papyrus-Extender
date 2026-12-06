@@ -48,4 +48,4 @@ namespace Papyrus::Events::detail
             logger::info("Initialized AnimationEventEx"sv);
         }
     };
-} // namespace Papyrus::Events::detail
+}  // namespace Papyrus::Events::detail
