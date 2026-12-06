@@ -2,7 +2,7 @@ set_xmakever("3.1.1")
 
 -- Globals
 PROJECT_NAME = "ScrabsPapyrusExtender"
-PROJECT_VERSION = "2.3.1"
+PROJECT_VERSION = "2.4.0"
 
 -- Project
 set_project(PROJECT_NAME)
