@@ -47,4 +47,5 @@ namespace Papyrus::Events
 
         RE::BSFixedString eventName[2];
     };
-}  // namespace Paprus::Event
+
+}  // namespace Papyrus::Events

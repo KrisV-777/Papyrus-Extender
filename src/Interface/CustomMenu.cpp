@@ -8,7 +8,7 @@ namespace Internal::Interface
       RE::IMenu()
     {
         this->inputContext = Context::kNone;
-        this->depthPriority = 3;
+        this->depthPriority = RE::UI_DEPTH_PRIORITY::kStandard;
         this->menuFlags.set(
             Flag::kCustomRendering,
             Flag::kAssignCursorToRenderer,

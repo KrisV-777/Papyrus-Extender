@@ -91,7 +91,6 @@ set_policy("check.auto_ignore_flags", false)
 add_rules("mode.debug", "mode.release")
 
 if is_mode("debug") then
-    add_defines("DEBUG")
     set_optimize("none")
 elseif is_mode("release") then
     add_defines("NDEBUG")

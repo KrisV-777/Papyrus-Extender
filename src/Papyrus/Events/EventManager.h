@@ -8,7 +8,7 @@ namespace Papyrus::Events
       public Singleton<EventManager>
     {
       public:
-#define SCRIPTEVENT(NAME, KIND, ...) SKSE::RegistrationMapUnique<NAME##_Filter, __VA_ARGS__> _##NAME{ "On" #NAME };
+#define SCRIPTEVENT(NAME, KIND, MAP, FILTER, ...) SKSE::Registration##MAP<FILTER, __VA_ARGS__> _##NAME{ "On" #NAME };
 #include ".defines/EventsMapUnique.def"
 #undef SCRIPTEVENT
 

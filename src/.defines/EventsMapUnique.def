@@ -1,3 +1,5 @@
-// #define SCRIPTEVENT(NAME, KIND, ...)
+// #define SCRIPTEVENT(NAME, KIND, MAP, FILTER, ...)
 
-SCRIPTEVENT(AnimationEventEx, 'aevx', const RE::Actor*, RE::BSFixedString, RE::BSFixedString)
+SCRIPTEVENT(AnimationEventEx, 'aevx', MapUnique, AnimationEventEx_Filter, const RE::Actor*, RE::BSFixedString, RE::BSFixedString)
+SCRIPTEVENT(Killing, 'kln2', Map, RE::FormID, const RE::Actor*)
+SCRIPTEVENT(Killed, 'kld2', Map, RE::FormID, const RE::Actor*)

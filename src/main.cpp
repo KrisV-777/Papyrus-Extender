@@ -3,19 +3,6 @@
 #include "Papyrus/Papyrus.h"
 #include "Serialization/Serialization.h"
 
-// static void SKSEMessageHandler(SKSE::MessagingInterface::Message* message)
-// {
-// 	switch (message->type) {
-// 	case SKSE::MessagingInterface::kPostLoad:
-// 	case SKSE::MessagingInterface::kSaveGame:
-// 	case SKSE::MessagingInterface::kDataLoaded:
-// 	case SKSE::MessagingInterface::kNewGame:
-// 	case SKSE::MessagingInterface::kPostLoadGame:
-// 		break;
-// 	}
-// }
-
-
 SKSE_PLUGIN_LOAD(const SKSE::LoadInterface* a_skse)
 {
     const auto plugin = SKSE::PluginDeclaration::GetSingleton();
@@ -62,12 +49,6 @@ SKSE_PLUGIN_LOAD(const SKSE::LoadInterface* a_skse)
     }
 
     Internal::Interface::CustomMenu::Register();
-
-    // const auto msging = SKSE::GetMessagingInterface();
-    // if (!msging->RegisterListener("SKSE", SKSEMessageHandler)) {
-    // 	logger::critical("Failed to register Listener");
-    // 	return false;
-    // }
 
     if (REL::Module::GetRuntime() != REL::Module::Runtime::VR)
         Hooks::Manager::Install();
